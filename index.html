@@ -3,12 +3,12 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Peter Neil Malabay — AI Automation Engineer. I build AI assistants and automations that handle the repetitive work in real businesses, with a person approving anything that matters. Open to AI automation roles.">
+<meta name="description" content="Peter Neil Malabay — AI Automation Engineer. I build AI agents and automations that handle the repetitive work in real businesses, with a person approving anything that matters. Open to AI automation roles.">
 <link rel="canonical" href="https://neilmlby.github.io/Malabay_Portfolio/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Peter Neil Malabay">
 <meta property="og:title" content="Peter Neil Malabay — AI Automation Engineer">
-<meta property="og:description" content="Peter Neil Malabay — AI Automation Engineer. I build AI assistants and automations that handle the repetitive work in real businesses, with a person approving anything that matters. Open to AI automation roles.">
+<meta property="og:description" content="Peter Neil Malabay — AI Automation Engineer. I build AI agents and automations that handle the repetitive work in real businesses, with a person approving anything that matters. Open to AI automation roles.">
 <meta property="og:url" content="https://neilmlby.github.io/Malabay_Portfolio/">
 <meta property="og:image" content="https://neilmlby.github.io/Malabay_Portfolio/og-image.jpg">
 <meta property="og:image:width" content="1200">
@@ -16,7 +16,7 @@
 <meta property="og:image:alt" content="Peter Neil Malabay, AI Automation Engineer">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Peter Neil Malabay — AI Automation Engineer">
-<meta name="twitter:description" content="Peter Neil Malabay — AI Automation Engineer. I build AI assistants and automations that handle the repetitive work in real businesses, with a person approving anything that matters. Open to AI automation roles.">
+<meta name="twitter:description" content="Peter Neil Malabay — AI Automation Engineer. I build AI agents and automations that handle the repetitive work in real businesses, with a person approving anything that matters. Open to AI automation roles.">
 <meta name="twitter:image" content="https://neilmlby.github.io/Malabay_Portfolio/og-image.jpg">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Peter Neil Malabay","jobTitle":"AI Automation Engineer","url":"https://neilmlby.github.io/Malabay_Portfolio/","sameAs":["https://www.linkedin.com/in/peter-neil-malabay-7aa046282"],"address":{"@type":"PostalAddress","addressLocality":"Rodriguez","addressRegion":"Rizal","addressCountry":"PH"},"alumniOf":"Technological Institute of the Philippines","knowsAbout":["AI agents","Retrieval-augmented generation (RAG)","Workflow automation","API integrations","Claude","Azure OpenAI","TypeScript","Next.js","Supabase"]}</script>
 <meta name="theme-color" content="#0a0d12">
@@ -1178,6 +1178,29 @@
   @media (max-width: 600px) { .about-spin-hint { left: auto; right: 14px; bottom: 14px; translate: none; } }
   /* the model's face is bigger than the photo's, so the "Sole developer" chip drops to the shoulder (phones already place it lower) */
   @media (min-width: 601px) { .about-card.is-3d ~ .chip-a { top: 60%; } }
+
+  /* Demo videos (preview) */
+  .demo-video-btn { margin-top: 14px; align-self: flex-start; width: max-content; display: inline-flex; align-items: center; gap: 8px; padding: 7px 14px 7px 10px; border-radius: 999px;
+    border: 1px solid color-mix(in srgb, var(--accent) 45%, transparent); background: color-mix(in srgb, var(--accent) 10%, transparent);
+    color: var(--accent); font-family: var(--font-mono); font-size: 0.8rem; font-weight: 600; cursor: pointer;
+    transition: background 0.2s var(--ease), transform 0.12s var(--ease); }
+  .demo-video-btn:hover { background: color-mix(in srgb, var(--accent) 18%, transparent); }
+  .demo-video-btn:active { transform: scale(0.97); }
+  .demo-video-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+  .demo-video-btn svg { width: 16px; height: 16px; }
+  .demo-video-len { opacity: 0.8; font-weight: 500; }
+  .vid-modal-overlay { position: fixed; inset: 0; background: rgba(4, 6, 10, 0.8); backdrop-filter: blur(4px); display: none;
+    align-items: center; justify-content: center; padding: 24px; z-index: 70; }
+  .vid-modal-overlay.open { display: flex; }
+  .vid-modal { width: min(1280px, 100%); background: var(--surface); border: 1px solid var(--border-strong); border-radius: var(--radius);
+    box-shadow: 0 30px 80px -20px rgba(0,0,0,0.6); overflow: hidden; }
+  .vid-modal-bar { display: flex; align-items: center; justify-content: space-between; padding: 12px 16px; border-bottom: 1px solid var(--border);
+    background: var(--bg-soft); font-family: var(--font-mono); font-size: 0.85rem; color: var(--text); }
+  .vid-modal-close { background: transparent; border: none; color: var(--text-dim); cursor: pointer; display: inline-flex; padding: 4px; border-radius: 6px; }
+  .vid-modal-close:hover { color: var(--accent); }
+  .vid-modal-close svg { width: 18px; height: 18px; }
+  .vid-modal video { display: block; width: 100%; height: auto; max-height: calc(88vh - 50px); background: #000; }
+  @media (prefers-reduced-motion: reduce) { .demo-video-btn { transition: none; } }
 </style>
 </head>
 <body>
@@ -1250,7 +1273,7 @@
         </div>
         </div>
         <h1><span class="w">Peter</span> <span class="w">Neil</span> <span class="w grad">Malabay</span></h1>
-        <p class="tagline">I build AI assistants and automations that handle the repetitive work in real businesses — connecting the tools a team already uses, with a person approving anything that matters.</p>
+        <p class="tagline">I build AI agents and automations that handle the repetitive work in real businesses — connecting the tools a team already uses, with a person approving anything that matters.</p>
         <div class="btn-row hero-ctas">
           <a class="btn primary" href="#projects">View my work<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
           <a class="btn ghost" href="#contact">Get in touch</a>
@@ -1258,9 +1281,9 @@
           <a class="btn ghost btn-icon" href="https://www.linkedin.com/in/peter-neil-malabay-7aa046282" target="_blank" rel="noopener" aria-label="LinkedIn (opens in a new tab)" title="LinkedIn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4V8h4v1.5A5.98 5.98 0 0 1 16 8z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
         </div>
         <div class="stats-row">
-          <div class="stat"><span class="stat-num" data-target="10">0</span><span class="stat-label">Projects built</span></div>
-          <div class="stat"><span class="stat-num" data-target="2700" data-suffix="+">0</span><span class="stat-label">Automated checks</span></div>
-          <div class="stat"><span class="stat-num" data-target="3">0</span><span class="stat-label">Courses completed</span></div>
+          <div class="stat"><span class="stat-num" data-target="4">0</span><span class="stat-label">AI agents in use</span></div>
+          <div class="stat"><span class="stat-num" data-target="13">0</span><span class="stat-label">Projects built</span></div>
+          <div class="stat"><span class="stat-num" data-target="4000" data-suffix="+">0</span><span class="stat-label">Automated checks</span></div>
         </div>
         <div class="meta">
           <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.1-7-11a7 7 0 1 1 14 0c0 4.9-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Rodriguez, Rizal, Philippines</span>
@@ -1296,8 +1319,8 @@
     <p class="marquee-title" id="mqTitle">Tools I've worked with</p>
     <div class="marquee-viewport">
       <div class="marquee-track">
-        <ul class="marquee-list" aria-labelledby="mqTitle"><li>Claude</li><li>Azure OpenAI</li><li>Next.js</li><li>TypeScript</li><li>Supabase</li><li>Netlify</li><li>GitHub Actions</li><li>Microsoft Graph</li><li>Microsoft Teams</li><li>Entra ID</li><li>AxisCare</li><li>Quo SMS</li><li>Dynamics 365</li><li>Meta Graph</li><li>YouTube Data</li><li>TikTok</li><li>monday.com</li><li>Google Sheets</li></ul>
-        <ul class="marquee-list" aria-hidden="true"><li>Claude</li><li>Azure OpenAI</li><li>Next.js</li><li>TypeScript</li><li>Supabase</li><li>Netlify</li><li>GitHub Actions</li><li>Microsoft Graph</li><li>Microsoft Teams</li><li>Entra ID</li><li>AxisCare</li><li>Quo SMS</li><li>Dynamics 365</li><li>Meta Graph</li><li>YouTube Data</li><li>TikTok</li><li>monday.com</li><li>Google Sheets</li></ul>
+        <ul class="marquee-list" aria-labelledby="mqTitle"><li>Claude</li><li>Azure OpenAI</li><li>Next.js</li><li>TypeScript</li><li>Supabase</li><li>Netlify</li><li>GitHub Actions</li><li>Microsoft Graph</li><li>Microsoft Teams</li><li>Bot Framework</li><li>Entra ID</li><li>AxisCare</li><li>Quo SMS</li><li>Dynamics 365</li><li>Meta Graph</li><li>YouTube Data</li><li>TikTok</li><li>monday.com</li><li>Google Sheets</li></ul>
+        <ul class="marquee-list" aria-hidden="true"><li>Claude</li><li>Azure OpenAI</li><li>Next.js</li><li>TypeScript</li><li>Supabase</li><li>Netlify</li><li>GitHub Actions</li><li>Microsoft Graph</li><li>Microsoft Teams</li><li>Bot Framework</li><li>Entra ID</li><li>AxisCare</li><li>Quo SMS</li><li>Dynamics 365</li><li>Meta Graph</li><li>YouTube Data</li><li>TikTok</li><li>monday.com</li><li>Google Sheets</li></ul>
       </div>
     </div>
   </div>
@@ -1366,6 +1389,7 @@
         <div class="tags">
           <span class="tag">Claude</span><span class="tag">Quo SMS</span><span class="tag">Microsoft Graph</span><span class="tag">Human-in-the-loop</span><span class="tag">Shadow testing</span><span class="tag">Cron</span>
         </div>
+        <button class="demo-video-btn" type="button" data-video="videos/ai-availability-agent.mp4" data-vtitle="AI Availability Agent" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg>Watch demo <span class="demo-video-len">0:59</span></button>
       </div>
       <div class="card wf-card reveal" data-cat="agents integrations">
         <button class="wf-thumb cert-viewable" type="button" data-cert="wf4" data-title="AxisCare Sync + AI Care-Note Review — workflow" aria-haspopup="dialog" aria-label="Open the AxisCare Sync + AI Care-Note Review workflow full size">
@@ -1379,6 +1403,7 @@
         <div class="tags">
           <span class="tag">Scheduled jobs</span><span class="tag">Claude</span><span class="tag">Privacy by design</span><span class="tag">Supabase</span>
         </div>
+        <button class="demo-video-btn" type="button" data-video="videos/axiscare-sync-care-note-review.mp4" data-vtitle="AxisCare Sync + AI Care-Note Review" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg>Watch demo <span class="demo-video-len">0:48</span></button>
       </div>
       <div class="card wf-card reveal" data-cat="agents">
         <button class="wf-thumb cert-viewable" type="button" data-cert="wf7" data-title="AI Care Plan Agent — workflow" aria-haspopup="dialog" aria-label="Open the AI Care Plan Agent workflow full size">
@@ -1392,6 +1417,7 @@
         <div class="tags">
           <span class="tag">Claude</span><span class="tag">Human-in-the-loop</span><span class="tag">Version history</span><span class="tag">Scheduled jobs</span>
         </div>
+        <button class="demo-video-btn" type="button" data-video="videos/ai-care-plan-agent.mp4" data-vtitle="AI Care Plan Agent" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg>Watch demo <span class="demo-video-len">0:48</span></button>
       </div>
       <div class="card wf-card reveal" data-cat="agents">
         <button class="wf-thumb cert-viewable" type="button" data-cert="wf5" data-title="AI Assistant for Staff — workflow" aria-haspopup="dialog" aria-label="Open the AI Assistant for Staff workflow full size">
@@ -1405,6 +1431,7 @@
         <div class="tags">
           <span class="tag">Claude tool use</span><span class="tag">RAG</span><span class="tag">Access control</span><span class="tag">Next.js</span>
         </div>
+        <button class="demo-video-btn" type="button" data-video="videos/ai-assistant-for-staff.mp4" data-vtitle="AI Assistant for Staff" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg>Watch demo <span class="demo-video-len">0:54</span></button>
       </div>
       <div class="card wf-card reveal" data-cat="integrations">
         <button class="wf-thumb cert-viewable" type="button" data-cert="wf2" data-title="Website Lead Intake → CRM — workflow" aria-haspopup="dialog" aria-label="Open the Website Lead Intake → CRM workflow full size">
@@ -1418,6 +1445,7 @@
         <div class="tags">
           <span class="tag">REST API</span><span class="tag">Webhooks</span><span class="tag">Supabase</span><span class="tag">Microsoft Teams</span>
         </div>
+        <button class="demo-video-btn" type="button" data-video="videos/website-lead-intake-crm.mp4" data-vtitle="Website Lead Intake → CRM" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg>Watch demo <span class="demo-video-len">0:54</span></button>
       </div>
       <div class="card wf-card reveal" data-cat="integrations">
         <button class="wf-thumb cert-viewable" type="button" data-cert="wf8" data-title="Hiring &amp; Onboarding Pipeline — workflow" aria-haspopup="dialog" aria-label="Open the Hiring &amp; Onboarding Pipeline workflow full size">
@@ -1431,6 +1459,7 @@
         <div class="tags">
           <span class="tag">Next.js</span><span class="tag">Supabase</span><span class="tag">E-signature</span><span class="tag">Microsoft Teams</span>
         </div>
+        <button class="demo-video-btn" type="button" data-video="videos/hiring-onboarding-pipeline.mp4" data-vtitle="Hiring &amp; Onboarding Pipeline" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg>Watch demo <span class="demo-video-len">0:47</span></button>
       </div>
       <div class="card wf-card reveal" data-cat="integrations">
         <button class="wf-thumb cert-viewable" type="button" data-cert="wf9" data-title="Microsoft Teams Bot — workflow" aria-haspopup="dialog" aria-label="Open the Microsoft Teams Bot workflow full size">
@@ -1444,6 +1473,7 @@
         <div class="tags">
           <span class="tag">Bot Framework</span><span class="tag">Microsoft Graph</span><span class="tag">Claude</span><span class="tag">Scheduled jobs</span>
         </div>
+        <button class="demo-video-btn" type="button" data-video="videos/microsoft-teams-bot.mp4" data-vtitle="Microsoft Teams Bot" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg>Watch demo <span class="demo-video-len">0:49</span></button>
       </div>
       <div class="card wf-card wide reveal" data-cat="integrations">
         <button class="wf-thumb cert-viewable" type="button" data-cert="wf6" data-title="Social Media Monitor + Weekly Report — workflow" aria-haspopup="dialog" aria-label="Open the Social Media Monitor + Weekly Report workflow full size">
@@ -1457,6 +1487,7 @@
         <div class="tags">
           <span class="tag">Meta Graph</span><span class="tag">YouTube Data</span><span class="tag">TikTok</span><span class="tag">PowerPoint</span><span class="tag">Claude</span>
         </div>
+        <button class="demo-video-btn" type="button" data-video="videos/social-media-monitor.mp4" data-vtitle="Social Media Monitor + Weekly Report" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg>Watch demo <span class="demo-video-len">0:42</span></button>
       </div>
       <div class="card wf-card wide reveal" data-cat="devops">
         <button class="wf-thumb cert-viewable" type="button" data-cert="wf3" data-title="Safe, Automatic Updates (CI/CD) — workflow" aria-haspopup="dialog" aria-label="Open the Safe, Automatic Updates (CI/CD) workflow full size">
@@ -1470,6 +1501,7 @@
         <div class="tags">
           <span class="tag">GitHub Actions</span><span class="tag">Netlify</span><span class="tag">Vitest</span><span class="tag">esbuild</span>
         </div>
+        <button class="demo-video-btn" type="button" data-video="videos/safe-automatic-updates.mp4" data-vtitle="Safe, Automatic Updates (CI/CD)" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg>Watch demo <span class="demo-video-len">0:42</span></button>
       </div>
     </div>
     <div class="proj-group reveal">
@@ -1720,6 +1752,7 @@
           <span class="tag">Shadow-mode testing</span>
           <span class="tag">Scheduled automation pipelines</span>
           <span class="tag">Microsoft Graph &amp; Teams</span>
+          <span class="tag">Teams bot (Bot Framework)</span>
           <span class="tag">Dynamics 365 Web API</span>
           <span class="tag">REST API integration</span>
         </div>
@@ -2129,7 +2162,7 @@
     about: function () { appendOut(["Peter Neil Malabay — AI Automation Engineer based in Rodriguez, Rizal, Philippines."]); },
     whoami: function () { COMMANDS.about(); },
     role: function () { appendOut(["Automation Engineer (contractual) @ Devoted Care Services (October 2026 – Present), sole developer", "Previously: DevOps Platform Engineer (AI Automation) @ Trend Micro (April 2025 – October 2026)"]); },
-    stack: function () { appendOut(["Claude API (tool use) · RAG · TypeScript · Next.js · Supabase · Netlify · GitHub Actions · Azure OpenAI · Microsoft Graph · Dynamics 365"]); },
+    stack: function () { appendOut(["Claude API (tool use) · RAG · TypeScript · Next.js · Supabase · Netlify · GitHub Actions · Azure OpenAI · Microsoft Graph · Bot Framework · Dynamics 365"]); },
     projects: function () {
       appendOut([
         "AI Availability Agent",
@@ -3078,6 +3111,29 @@
     }, { rootMargin: "900px 0px" });
     io.observe(card);
   })();
+</script>
+
+<div class="vid-modal-overlay" id="vidModal" role="dialog" aria-modal="true" aria-labelledby="vidModalTitle">
+  <div class="vid-modal">
+    <div class="vid-modal-bar"><span id="vidModalTitle"></span>
+      <button class="vid-modal-close" type="button" aria-label="Close video"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"/></svg></button></div>
+    <video id="vidModalVideo" controls playsinline preload="none"></video>
+  </div>
+</div>
+<script>
+(() => {
+  const ov = document.getElementById('vidModal'), v = document.getElementById('vidModalVideo'), ttl = document.getElementById('vidModalTitle'), x = ov.querySelector('.vid-modal-close');
+  let back = null;
+  const close = () => { v.pause(); v.removeAttribute('src'); v.load(); ov.classList.remove('open'); document.body.style.overflow = ''; if (back) back.focus(); };
+  document.addEventListener('click', (e) => {
+    const b = e.target.closest('.demo-video-btn'); if (!b) return;
+    back = b; ttl.textContent = b.dataset.vtitle + ' · demo'; v.src = b.dataset.video; ov.classList.add('open'); document.body.style.overflow = 'hidden';
+    x.focus(); v.play().catch(() => {});
+  });
+  x.addEventListener('click', close);
+  ov.addEventListener('click', (e) => { if (e.target === ov) close(); });
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && ov.classList.contains('open')) close(); });
+})();
 </script>
 </body>
 </html>
